@@ -139,18 +139,6 @@ AWS RDS MySQL is used as the backend database to store:
 
 ---
 
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- PHP
-- MySQL
-- AWS RDS
-- Nginx
-
----
-
 ## Future Enhancements
 
 - User Login & Registration
@@ -173,8 +161,3 @@ AWS RDS MySQL is used as the backend database to store:
 - Responsive web application development
 
 ---
-
-
-Cloud Engineer | DevOps Enthusiast
-
-GitHub: https://github.com/ChachareVishakha
